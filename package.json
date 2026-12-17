@@ -1,0 +1,13 @@
+{
+  "name": "midr-location-based-delivery-tests",
+  "private": true,
+  "version": "1.0.7",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:js": "node --check assets/js/admin-rates.js && node --check assets/js/classic-checkout.js && node --check assets/js/block-checkout.js && node --check assets/js/pending-rate.js"
+  },
+  "devDependencies": {
+    "php-parser": "^3.2.5"
+  }
+}
